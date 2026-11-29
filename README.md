@@ -31,7 +31,7 @@ Go to the ASUS Support page for **`S5507QA`** (`Driver & Tools` -> `Windows 11 6
 Run the following commands in your terminal to extract `.mbn`, `.elf`, and `.fw` files from the downloaded packages and update `initramfs`:
 
 ```bash
-sudo apt-get update && sudo apt-get install -y p7zip-full cabextract
+sudo apt-get install -y p7zip-full cabextract
 
 WORK_DIR="/tmp/qcom_fw_extract/extracted"
 TARGET_DIR="/lib/firmware/qcom/x1p42100/ASUSTeK/vivobook-s15"
@@ -71,7 +71,7 @@ sudo systemctl reboot -i
 sudo dmesg | grep -i -E "firmware|adsp|battmgr|purwa"
 ```
 
-Battery percentage in the top bar and GPU acceleration should work right after boot.
+Battery percentage in the top bar and GPU acceleration should work after boot.
 
 ## Note
 
